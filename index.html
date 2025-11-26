@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Radiance Beauty Salon & Spa</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; background:#f8f8f8; color:#222;}
+    header { background: #e0b7cf; padding: 32px 0; text-align: center;}
+    header h1 { margin:0; font-size: 2.5em;}
+    nav { background: #d48dad; padding: 12px; }
+    nav a { color:#fff; text-decoration:none; margin:0 18px; font-size:1.1em;}
+    .container { max-width:900px; margin:auto; padding:24px;}
+    h2 { color: #a34d7c; margin-top: 32px; }
+    .services, .gallery { display: flex; flex-wrap: wrap; gap: 28px; }
+    .service-item { background: #fff; border-radius: 7px; box-shadow: 0 2px 10px #e0e0e0; padding: 24px; flex: 1; min-width: 220px;}
+    .service-item h3 { margin-top: 0;}
+    .gallery-item { background: #fff; border-radius: 7px; overflow: hidden; box-shadow: 0 2px 12px #d3d3d3; width:230px;}
+    .gallery-item img { width:100%; display:block;}
+    .gallery-item p { text-align: center; padding: 8px; margin: 0;}
+    form { background: #fff; padding: 24px; border-radius:7px; box-shadow:0 2px 8px #ececec; max-width:450px; margin:auto;}
+    label { display:block; margin-bottom:8px;}
+    input, select, textarea { width:100%; padding:8px; margin-bottom:16px; border:1px solid #ccc; border-radius:3px;}
+    button { background: #a34d7c; color: #fff; border: none; padding: 12px 28px; font-size: 1em; border-radius: 3px;}
+    footer { background: #e0b7cf; text-align: center; padding:24px 0; margin-top:40px;}
+    @media(max-width:700px) {
+      .services, .gallery { flex-direction:column; }
+      .service-item, .gallery-item { min-width: unset; width:100%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Radiance Beauty Salon & Spa</h1>
+    <p>Feel Beautiful. Be Radiant.</p>
+  </header>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#booking">Book Online</a>
+    <a href="#gallery">Gallery</a>
+  </nav>
+  <div class="container">
+    <section id="services">
+      <h2>Our Services</h2>
+      <div class="services">
+        <div class="service-item">
+          <h3>Professional Makeup</h3>
+          <p>Let our makeup artists enhance your natural beauty for weddings, events, or every day. Includes skin prep and tailored application.</p>
+          <p><strong>Starting at ₹50,000</strong></p>
+        </div>
+        <div class="service-item">
+          <h3>Brow Shaping & Tint</h3>
+          <p>Expert brow shaping using waxing or threading, plus optional tinting for fuller, defined brows.</p>
+          <p><strong>Starting at ₹5,000</strong></p>
+        </div>
+        <div class="service-item">
+          <h3>Classic Lash Extensions</h3>
+          <p>Flawless, soft lashes applied for extra length and volume. Custom shapes and materials available.</p>
+          <p><strong>Starting at ₹20,000</strong></p>
+        </div>
+        <div class="service-item">
+          <h3>Women's Haircut & Style</h3>
+          <p>Includes consultation, shampoo, cut, and professional styling. Add-ons: deep conditioning, color services.</p>
+          <p><strong>Starting at ₹10,000</strong></p>
+        </div>
+        <div class="service-item">
+          <h3>Full Body Waxing</h3>
+          <p>Smooth skin from head to toe with our comprehensive waxing packages. Choose from arms, legs, underarms, bikini, or full body.</p>
+          <p><strong>Starting at ₹40,000</strong></p>
+        </div>
+        <div class="service-item">
+          <h3>Custom Nail Enhancements</h3>
+          <p>Beautiful nail designs, including art, gel polish, or acrylic overlays. Luxury embellishments available.</p>
+          <p><strong>Starting at ₹9,000</strong></p>
+        </div>
+        <div class="service-item">
+          <h3>Personalized Wellness</h3>
+          <p>Holistic programs with skin care, massage, stress-relief therapies, and nutritional advice for true radiance.</p>
+          <p><strong>Starting at ₹30,500</strong></p>
+        </div>
+      </div>
+    </section>
+    <section id="booking">
+        <h2>Book an Appointment</h2>
+      <form>
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+        <label for="phone">Phone:</label>
+        <input type="text" id="phone" name="phone" required>
+        <label for="service">Select Service:</label>
+        <select id="service" name="service" required>
+          <option value="">--Choose Service--</option>
+          <option value="makeup">Professional Makeup</option>
+          <option value="brow">Brow Shaping & Tint</option>
+          <option value="lashes">Classic Lash Extensions</option>
+          <option value="haircut">Women's Haircut & Style</option>
+          <option value="waxing">Full Body Waxing</option>
+          <option value="nails">Custom Nail Enhancements</option>
+          <option value="wellness">Personalized Wellness</option>
+        </select>
+        <label for="date">Preferred Date:</label>
+        <input type="date" id="date" name="date" required>
+        <label for="time">Preferred Time:</label>
+        <input type="time" id="time" name="time" required>
+        <label for="notes">Comments/Requests:</label>
+        <textarea id="notes" name="notes" rows="3"></textarea>
+        <button type="submit">Submit Booking</button>
+      </form>
+    </section>
+    <section id="gallery">
+      <h2>Before & After Gallery</h2>
+      <div class="gallery">
+        <div class="gallery-item">
+          <img src="https://wl-brightside.cf.tsp.li/resize/728x/jpg/a81/d0c/cf719d560789c015bec74b1217.jpg" alt="Makeup before & after">
+          <p>Makeup Transformation</p>
+        </div>
+        <div class="gallery-item">
+          <img src="https://i.pinimg.com/736x/ee/1b/14/ee1b146b8f8c97e5c95b43f719a023cd.jpg" alt="Haircut before & after">
+          <p>Haircut & Styling</p>
+        </div>
+        <div class="gallery-item">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW7f3P7Zc2h85VmQXqvsvUamH4jEPZwVM_Kg&s" alt="Brows before & after">
+          <p>Brow Shaping</p>
+        </div>
+        <div class="gallery-item">
+          <img src="https://i.ytimg.com/vi/6qOivyWZq2Y/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLDPAUr4C7QcRTTtenj9y5111ZUDyQ" alt="Nails before & after">
+          <p>Nail Enhancements</p>
+        </div>
+      </div>
+    </section>
+  </div>
+  <footer>
+    <p>&copy; 2025 Radiance Beauty Salon & Spa | All rights reserved.</p>
+    <p>123 Blossom Street, Mumbai | Phone: +91-98765-43210 | Email: info@radiancebeauty.in</p>
+  </footer>
+</body>
+</html>
